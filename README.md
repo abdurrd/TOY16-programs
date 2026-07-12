@@ -7,9 +7,9 @@
 
 #### Instruction Formats
 
-| . . . . | . . . . | . . . . | . . . .|
-Format RR: | opcode  |    d    |    s    |    t   |  (0-6, A-B)
-Format A:  | opcode  |    d    |       addr       |  (7-9, C-F)
+##### | . . . . | . . . . | . . . . | . . . .|
+##### Format RR: | opcode  |    d    |    s    |    t   |  (0-6, A-B)
+##### Format A:  | opcode  |    d    |       addr       |  (7-9, C-F)
 
 ## Arithmetic and Logical Operations
 
