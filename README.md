@@ -1,7 +1,11 @@
 # Programs writen in TOY-16 ASM
 ### Abdur Rehman 33607
 
-#### add_float.toy: Takes 2 16-bit floating point values and add them. 
+### Program Descriptions:
+
+#### add_float.toy: Takes 2 16-bit floating point values and adds them. 
+#### frac_to_float.toy: Takes numerator and denominator and divides them and stores value as 16-bit float.
+#### conversion.toy: Converts signed 16-bit integer to 16-bit float.
 
 ### TOY REFERENCE CARD
 
